@@ -10,8 +10,8 @@ Today I lead partnerships for a hospitality technology company, and I build my o
 - Hands-on full-stack: Python, JavaScript, FastAPI, Django, React, Vite, PostgreSQL, Docker, Google Apps Script.
 
 **Selected work**
-- **[Wet Your Plants](https://github.com/Dgomez1916/Wet-Your-Plants):** plant care assistant built by a four-person team. I owned product design and management, ran the sprints as Scrum Master, and built the API integrations. FastAPI, PostgreSQL, Vite, Material UI. 321 commits.
-- **[Driven DMS](https://github.com/Dgomez1916/Driven-DMS):** dealership management system with inventory, sales and service microservices. I built the Sales service and designed its flow from fourteen years of running a dealer group.
+- **[Wet Your Plants](https://github.com/danny-gomez/Wet-Your-Plants):** plant care assistant built by a four-person team. I owned product design and management, ran the sprints as Scrum Master, and built the API integrations. FastAPI, PostgreSQL, Vite, Material UI. 321 commits.
+- **[Driven DMS](https://github.com/danny-gomez/Driven-DMS):** dealership management system with inventory, sales and service microservices. I built the Sales service and designed its flow from fourteen years of running a dealer group.
 
 **Currently building:** a field sales app for reps who sell in person to local businesses.
 
